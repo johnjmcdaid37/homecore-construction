@@ -1,7 +1,7 @@
 {
   "channel_url": "https://www.youtube.com/@HomeCoreConstruction",
   "channel_handle": "@HomeCoreConstruction",
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "notes": "Source of truth for the Videos page. Only visibility=public entries render. To add a scheduled video on its date: set visibility to public, fill youtube_id and upload_date, then run python3 scripts/build_videos.py. Leave publish_at as documentation of the original schedule.",
   "videos": [
     {
@@ -639,6 +639,54 @@
       "upload_date": "2026-11-24",
       "visibility": "public",
       "youtube_id": "bBBRfzcWRRc"
+    },
+    {
+      "blurb": "Can I see your work? Sure. A look across our finished projects.",
+      "description": "\"Can I see your work?\" Sure. We'll let the results speak for themselves. A look at HomeCore Construction projects across Long Island, from the planning and behind the scenes work to the finished spaces. Every project reflects the care, craftsmanship and attention to detail we put into our work. Thinking about your next renovation or custom home? Talk to HomeCore Construction.",
+      "duration": "PT18S",
+      "featured": false,
+      "id": "Nov28",
+      "pages": [
+        "custom-homes",
+        "whole-home-renovation"
+      ],
+      "publish_at": "2026-11-28T09:00:00-05:00",
+      "shorts": true,
+      "tags": [
+        "our work",
+        "custom home",
+        "home renovation",
+        "custom homes",
+        "finished projects"
+      ],
+      "title": "Can I See Your Work? Sure",
+      "upload_date": "2026-11-24",
+      "visibility": "public",
+      "youtube_id": "OX0N6Wqt76Y"
+    },
+    {
+      "blurb": "Steel, footings, framing, siding and windows, fifteen seconds at a time.",
+      "description": "15 seconds on site with HomeCore Construction. A quick look at our crews at work across Long Island job sites: steel beams leveled and welded, footings formed, walls and roofs framed, siding cut and fastened, and new windows set in place. Planning a build or renovation on Long Island? Talk to HomeCore Construction.",
+      "duration": "PT20S",
+      "featured": false,
+      "id": "Nov29",
+      "pages": [
+        "custom-homes",
+        "roofing-siding-windows"
+      ],
+      "publish_at": "2026-11-29T09:00:00-05:00",
+      "shorts": true,
+      "tags": [
+        "construction life",
+        "job site",
+        "framing",
+        "steel beam",
+        "window installation"
+      ],
+      "title": "15 Seconds On Site",
+      "upload_date": "2026-11-24",
+      "visibility": "public",
+      "youtube_id": "ow67Z4W4-D8"
     }
   ]
 }

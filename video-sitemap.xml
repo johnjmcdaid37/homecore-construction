@@ -377,4 +377,30 @@
       <video:live>no</video:live>
     </video:video>
   </url>
+  <url>
+    <loc>https://homecoregc.com/videos/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/OX0N6Wqt76Y/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Can I See Your Work? Sure</video:title>
+      <video:description>&quot;Can I see your work?&quot; Sure. We'll let the results speak for themselves. A look at HomeCore Construction projects across Long Island, from the planning and behind the scenes work to the finished spaces. Every project reflects the care, craftsmanship and attention to detail we put into our work. Thinking about your next renovation or custom home? Talk to HomeCore Construction.</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=OX0N6Wqt76Y</video:content_loc>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/OX0N6Wqt76Y</video:player_loc>
+      <video:publication_date>2026-11-24T09:00:00-05:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://homecoregc.com/videos/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ow67Z4W4-D8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>15 Seconds On Site</video:title>
+      <video:description>15 seconds on site with HomeCore Construction. A quick look at our crews at work across Long Island job sites: steel beams leveled and welded, footings formed, walls and roofs framed, siding cut and fastened, and new windows set in place. Planning a build or renovation on Long Island? Talk to HomeCore Construction.</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=ow67Z4W4-D8</video:content_loc>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/ow67Z4W4-D8</video:player_loc>
+      <video:publication_date>2026-11-24T09:00:00-05:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
 </urlset>
