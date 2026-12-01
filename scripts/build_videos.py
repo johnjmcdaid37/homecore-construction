@@ -352,24 +352,35 @@ def build_videos_page(data: dict, public: list[dict]) -> None:
 
     item_list = {
         "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        "@id": "https://homecoregc.com/videos/#page",
-        "url": "https://homecoregc.com/videos/",
-        "name": "Watch HomeCore Construction at work",
-        "description": desc,
-        "isPartOf": {"@id": "https://homecoregc.com/#website"},
-        "about": {"@id": "https://homecoregc.com/#business"},
-        "mainEntity": {
-            "@type": "ItemList",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": i + 1,
-                    "item": video_object_ld(v),
-                }
-                for i, v in enumerate(public)
-            ],
-        },
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://homecoregc.com/#website",
+                "url": "https://homecoregc.com/",
+                "name": "HomeCore Construction",
+                "publisher": {"@id": "https://homecoregc.com/#business"},
+            },
+            {
+                "@type": "CollectionPage",
+                "@id": "https://homecoregc.com/videos/#page",
+                "url": "https://homecoregc.com/videos/",
+                "name": "Watch HomeCore Construction at work",
+                "description": desc,
+                "isPartOf": {"@id": "https://homecoregc.com/#website"},
+                "about": {"@id": "https://homecoregc.com/#business"},
+                "mainEntity": {
+                    "@type": "ItemList",
+                    "itemListElement": [
+                        {
+                            "@type": "ListItem",
+                            "position": i + 1,
+                            "item": video_object_ld(v),
+                        }
+                        for i, v in enumerate(public)
+                    ],
+                },
+            },
+        ],
     }
     video_ld = json.dumps(item_list, indent=2)
 
@@ -441,7 +452,6 @@ def build_videos_page(data: dict, public: list[dict]) -> None:
 {body}
 {footer}
 
-{schema}
 <script type="application/ld+json">
 {video_ld}
 </script>

@@ -40,9 +40,9 @@ TOWNS = [
  dict(
   slug="garden-city", name="Garden City", short="Garden City",
   title="Contractor in Garden City, NY | Custom Homes, Kitchens &amp; Baths | HomeCore Construction",
-  desc="HomeCore Construction is building a custom home and finished a master bathroom in Garden City. Kitchens, baths, additions and rebuilds for Garden City homes.",
+  desc="HomeCore Construction is building a custom home, finished a master bathroom, and rebuilt two driveways in Garden City. Kitchens, baths, additions and rebuilds for Garden City homes.",
   og=BASE + CH + "65-where-it-stands.jpg",
-  hero="A custom home rebuild underway and a finished master bathroom, right here in the Village of Garden City.",
+  hero="A custom home rebuild underway, a finished master bathroom, and two driveway rebuilds, right here in the Village of Garden City.",
   h2="Building and Remodeling in Garden City",
   intro=[
    'Garden City was founded in 1869 by Alexander Turney Stewart as one of the first planned communities in the country, and it shows in the housing: brick and stucco Tudors, center hall colonials, shingled Dutch colonials and Capes on tree lined streets, many of them close to a century old. HomeCore Construction works on exactly these houses, from <a href="/kitchen-remodeling">kitchens</a> and <a href="/bathroom-remodeling">primary baths</a> to <a href="/home-additions">rear additions</a> and full <a href="/custom-homes">custom home rebuilds</a>.',
@@ -56,19 +56,23 @@ TOWNS = [
               img(CH+"57-stone-climbing-the-corner.webp",1050,1400,"Stone veneer","Masons setting stone veneer up the corner of the house from staging.")],
         links=[("/projects/progress-stories/custom-home-1","Follow the Build"),("/projects/projects-in-progress","Projects in Progress")]),
    dict(eyebrow="Finished", h2="A Finished Master Bathroom in Garden City",
-        sub="A gut remodel with a frameless glass shower, a double vanity under arched mirrors and tile from floor to ceiling.",
-        imgs=[img(BA+"37-double-vanity-under-arched-mirrors.webp",1400,1050,"Double vanity","A gray double vanity under a pair of arched mirrors."),
-              img(BA+"42-frameless-glass-shower.webp",1050,1400,"Glass shower","The walk in shower behind frameless glass."),
-              img(BA+"44-the-finished-master-bath.webp",1050,1400,"Finished","The finished master bath, ready for the homeowners.")],
-        links=[("/projects/progress-stories/bathroom-1","See the Bath Story"),("/projects/past-projects","Past Projects")]),
+        sub="A gut remodel in an older house with stone, brick and plaster walls: a walk in steam shower, large format porcelain on the floors and walls running to the ceiling, marble trim, a double vanity our mill shop recreated from a magazine photo, a small custom bench, and the powder room next door.",
+        imgs=[img(BA+"37-double-vanity-under-arched-mirrors.webp",1400,1050,"Double vanity","A gray painted double vanity under a pair of arched mirrors, built in our mill shop."),
+              img(BA+"42-frameless-glass-shower.webp",1050,1400,"Steam shower","The walk in steam shower behind frameless glass, with a bench and niche."),
+              img(BA+"44-the-finished-master-bath.webp",1050,1400,"Finished","The finished Garden City master bath, ready for the homeowners.")],
+        links=[("/projects/progress-stories/bathroom-1","Read the Project Story"),("/bathroom-remodeling","Bathroom Remodeling"),("/custom-millwork","Custom Millwork")]),
+   dict(eyebrow="Our Work", h2="Two Driveway Rebuilds in Garden City",
+        sub="A paver driveway rebuilt from the original surface through excavation, drainage and new pavers, and a 1947 home's driveway enlarged to 36 by 12 feet in 6 inch, 4,000 PSI concrete with sawn granite Belgian block set flush along both sides. Follow each build in the Progress Stories linked below.",
+        imgs=[],
+        links=[("/projects/progress-stories/driveway-1","See the Paver Driveway Story"),("/projects/progress-stories/driveway-2","See the Belgian Block Driveway Story")]),
   ],
   types=[("Custom home rebuilds","When an older house cannot be saved, we take it down and build new on the same lot, from foundation and steel to siding and finishes."),
          ("Primary baths","Gut remodels with waterproofed walk in showers, frameless glass and vanities built in our shop."),
          ("Kitchens in older homes","Opening up closed kitchens, adding islands and running new electric and plumbing behind plaster walls."),
-         ("Rear additions","Family rooms, mudrooms and bigger kitchens added to the back of the house, with the roofline and siding tied in.")],
+         ("Driveways","Paver rebuilds and concrete driveways with Belgian block edges, built for Garden City houses.")],
   permits='Garden City is an incorporated village, so building permits are filed with the Incorporated Village of Garden City building department rather than the Town of Hempstead. The village looks at exterior changes as well as structural work, so we confirm what applies to your project before the design is final, then handle filing and inspections through final sign off.',
   nearby=[("mineola","Mineola","just north, across Old Country Road"),("westbury","Westbury","a short drive east"),("rockville-centre","Rockville Centre","to the south")],
-  faq=[("Are you working on any homes in Garden City right now?","Yes. HomeCore Construction has a custom home rebuild with a rear addition underway in Garden City, and we recently finished a master bathroom in the village. Both are shown on this page and in our Progress Stories."),
+  faq=[("Are you working on any homes in Garden City right now?","Yes. HomeCore Construction has a custom home rebuild with a rear addition underway in Garden City, a finished master bathroom, and two driveway rebuilds in the village. They are shown on this page and in our Progress Stories."),
        ("Who handles permits for a remodel in Garden City?","Garden City is an incorporated village with its own building department. HomeCore Construction prepares the filing, works with the village through review and inspections, and takes the job to final sign off."),
        ("Can you match the trim and cabinetry in an older Garden City home?","Yes. Our cabinetry, vanities and trim are built in our own Long Island millwork shop, so we can match existing profiles and finishes in older colonials and Tudors."),
        ("Are you licensed in Nassau County?","Yes. HomeCore Construction holds Nassau County Home Improvement License 205185 and Suffolk County Home Improvement License HI-74242."),
@@ -341,14 +345,14 @@ def body(t):
 ''' + "\n".join(f"    <p>{p}</p>" for p in t["intro"]) + "\n  </div>\n</section>"]
     for j in t.get("jobs", []):
         links = " ".join(f'<a href="{u}" class="btn-outline-navy">{l}</a>' for u, l in j["links"])
+        stages = ""
+        if j.get("imgs"):
+            stages = '<div class="stages">\n      ' + "\n      ".join(j["imgs"]) + '\n    </div>\n    '
         out.append(f'''<section class="alt-bg">
   <div class="wrap">
     <div class="center"><p class="section-eyebrow">{j["eyebrow"]}</p><h2>{j["h2"]}</h2></div>
     <p class="section-sub">{j["sub"]}</p>
-    <div class="stages">
-      ''' + "\n      ".join(j["imgs"]) + f'''
-    </div>
-    <p class="center" style="margin-top:34px">{links}</p>
+    {stages}<p class="center" style="margin-top:34px">{links}</p>
   </div>
 </section>''')
     cards = "".join(f"<div><h3>{a}</h3><p>{b}</p></div>" for a, b in t["types"])
