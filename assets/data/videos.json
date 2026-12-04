@@ -1,7 +1,7 @@
 {
   "channel_url": "https://www.youtube.com/@HomeCoreConstruction",
   "channel_handle": "@HomeCoreConstruction",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "notes": "Source of truth for the Videos page. Only visibility=public entries render. To add a scheduled video on its date: set visibility to public, fill youtube_id and upload_date, then run python3 scripts/build_videos.py. Leave publish_at as documentation of the original schedule.",
   "videos": [
     {
@@ -687,6 +687,54 @@
       "upload_date": "2026-11-24",
       "visibility": "public",
       "youtube_id": "ow67Z4W4-D8"
+    },
+    {
+      "blurb": "Everyone sees the finished home. Here's the work that comes first.",
+      "description": "Everyone sees the finished home... but the real work starts long before that. Finished HomeCore Construction spaces on Long Island, a white shingle-style home, a glass walk-in shower, an open kitchen with an island and pendant lights, and a freestanding soaking tub, followed by the work behind them: framing and plumbing inside open walls, concrete poured over radiant floor heating tubing, a wall opened up for a new window, framing cuts on the miter saw, and new foundation walls being formed, waterproofed and insulated. From the foundation and framing to the electrical, plumbing and everything in between, every stage matters for the quality, safety and longevity of your home. A well-built home starts long before the finishing touches. Planning a build or renovation on Long Island? Talk to HomeCore Construction.",
+      "duration": "PT19S",
+      "featured": false,
+      "id": "Dec02",
+      "pages": [
+        "custom-homes",
+        "whole-home-renovation"
+      ],
+      "publish_at": "2026-12-02T09:00:00-05:00",
+      "shorts": true,
+      "tags": [
+        "behind the build",
+        "new construction",
+        "custom home",
+        "foundation",
+        "framing"
+      ],
+      "title": "Everyone Sees the Finished Home",
+      "upload_date": "2026-11-27",
+      "visibility": "public",
+      "youtube_id": "dBsUxCFu-fU"
+    },
+    {
+      "blurb": "Built today, lived in tomorrow, remembered for generations.",
+      "description": "Built today. Lived in tomorrow. Remembered for generations. HomeCore Construction crews at work on Long Island, welding steel, framing above a new foundation and cutting lumber on the miter saw, then the finished result: a dark-cabinet kitchen with island seating, a bright white kitchen with stainless appliances, and a white farmhouse-style custom home with a new stone walkway. The things we build can stand for generations. We take pride in every detail, knowing the work we do today leaves a lasting impact tomorrow. Built with purpose. Made to last. Planning a custom home or renovation on Long Island? Talk to HomeCore Construction.",
+      "duration": "PT19S",
+      "featured": false,
+      "id": "Dec04",
+      "pages": [
+        "custom-homes",
+        "kitchen-remodeling"
+      ],
+      "publish_at": "2026-12-04T09:00:00-05:00",
+      "shorts": true,
+      "tags": [
+        "built to last",
+        "custom home",
+        "custom home builder",
+        "new construction",
+        "kitchen renovation"
+      ],
+      "title": "Built Today. Lived In Tomorrow. Remembered for Generations.",
+      "upload_date": "2026-11-27",
+      "visibility": "public",
+      "youtube_id": "FROThq32v-8"
     }
   ]
 }
