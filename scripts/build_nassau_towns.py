@@ -41,7 +41,7 @@ TOWNS = [
   slug="garden-city", name="Garden City", short="Garden City",
   title="Contractor in Garden City, NY | Custom Homes, Kitchens &amp; Baths | HomeCore Construction",
   desc="HomeCore Construction is building a custom home, finished a master bathroom, and rebuilt two driveways in Garden City. Kitchens, baths, additions and rebuilds for Garden City homes.",
-  og=BASE + CH + "65-where-it-stands.jpg",
+  og=BASE + CH + "67-where-it-stands.jpg",
   hero="A custom home rebuild underway, a finished master bathroom, and two driveway rebuilds, right here in the Village of Garden City.",
   h2="Building and Remodeling in Garden City",
   intro=[
@@ -51,7 +51,7 @@ TOWNS = [
   jobs=[
    dict(eyebrow="In Progress", h2="A Custom Home Rebuild in Garden City",
         sub="A full rebuild with a rear addition: steel, framing, shingle siding and a stone veneer front porch with bluestone steps.",
-        imgs=[img(CH+"65-where-it-stands.webp",1400,1050,"Where it stands","The front of the house with gray shingle siding, a stone veneer porch and new bluestone steps."),
+        imgs=[img(CH+"67-where-it-stands.webp",1400,1050,"Where it stands","The front of the house with the staging down, gray shingle siding above and stone veneer across the first floor."),
               img(CH+"64-back-of-the-house-sided.webp",1400,1050,"Back of the house","The rear addition fully sided in gray shingles, with French doors and new windows."),
               img(CH+"57-stone-climbing-the-corner.webp",1050,1400,"Stone veneer","Masons setting stone veneer up the corner of the house from staging.")],
         links=[("/projects/progress-stories/custom-home-1","Follow the Build"),("/projects/projects-in-progress","Projects in Progress")]),
