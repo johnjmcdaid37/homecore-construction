@@ -1,7 +1,7 @@
 {
   "channel_url": "https://www.youtube.com/@HomeCoreConstruction",
   "channel_handle": "@HomeCoreConstruction",
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "notes": "Source of truth for the Videos page. Only visibility=public entries render. To add a scheduled video on its date: set visibility to public, fill youtube_id and upload_date, then run python3 scripts/build_videos.py. Leave publish_at as documentation of the original schedule.",
   "videos": [
     {
@@ -735,6 +735,29 @@
       "upload_date": "2026-11-27",
       "visibility": "public",
       "youtube_id": "FROThq32v-8"
+    },
+    {
+      "blurb": "A finished master bath, with quality you can see in every detail.",
+      "description": "Quality you can see in every detail. A look at a finished HomeCore Construction master bathroom on Long Island: a frameless glass walk-in shower with a rain shower head, matte black fixtures and a built-in niche, marble-look tile walls, glass-front linen cabinetry, arched mirrors with bronze vanity lights, and a double vanity. Good craftsmanship speaks for itself. From careful installations to clean finishes and quality materials, great results come from doing things right at every stage. Thinking about a bathroom remodel on Long Island? Talk to HomeCore Construction.",
+      "duration": "PT20S",
+      "featured": false,
+      "id": "Dec05",
+      "pages": [
+        "bathroom-remodeling"
+      ],
+      "publish_at": "2026-12-05T09:00:00-05:00",
+      "shorts": true,
+      "tags": [
+        "bathroom remodel",
+        "master bathroom",
+        "bathroom renovation",
+        "walk in shower",
+        "frameless glass shower"
+      ],
+      "title": "Master Bath Remodel: Quality You Can See in Every Detail",
+      "upload_date": "2026-11-27",
+      "visibility": "public",
+      "youtube_id": "mvz0EbWILDE"
     }
   ]
 }

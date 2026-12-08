@@ -429,4 +429,17 @@
       <video:live>no</video:live>
     </video:video>
   </url>
+  <url>
+    <loc>https://homecoregc.com/videos/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/mvz0EbWILDE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Master Bath Remodel: Quality You Can See in Every Detail</video:title>
+      <video:description>Quality you can see in every detail. A look at a finished HomeCore Construction master bathroom on Long Island: a frameless glass walk-in shower with a rain shower head, matte black fixtures and a built-in niche, marble-look tile walls, glass-front linen cabinetry, arched mirrors with bronze vanity lights, and a double vanity. Good craftsmanship speaks for itself. From careful installations to clean finishes and quality materials, great results come from doing things right at every stage. Thinking about a bathroom remodel on Long Island? Talk to HomeCore Construction.</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=mvz0EbWILDE</video:content_loc>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/mvz0EbWILDE</video:player_loc>
+      <video:publication_date>2026-11-27T09:00:00-05:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
 </urlset>
