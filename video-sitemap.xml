@@ -442,4 +442,17 @@
       <video:live>no</video:live>
     </video:video>
   </url>
+  <url>
+    <loc>https://homecoregc.com/videos/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/t-fmGNzazoI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>A New Entry From the Garage</video:title>
+      <video:description>A brand new way into the house, straight from the garage. This Long Island family had a house full of kids and friends coming and going, so HomeCore Construction opened up a new entry from the garage into the house. Watch it come together in order: cutting the opening, demo, framing, drywall, tape and mud, paint, the new floor and trim, plus a hallway powder room finished with floral wallpaper, shiplap and a herringbone tile floor.</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=t-fmGNzazoI</video:content_loc>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/t-fmGNzazoI</video:player_loc>
+      <video:publication_date>2026-12-15T09:00:00-05:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
 </urlset>

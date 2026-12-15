@@ -716,6 +716,8 @@ def patch_page_embeds(public: list[dict]) -> None:
         "bathroom-remodeling": ROOT / "bathroom-remodeling.html",
         "whole-home-renovation": ROOT / "whole-home-renovation.html",
         "roofing-siding-windows": ROOT / "roofing-siding-windows.html",
+        "projects/progress-stories/garage-opening-1": ROOT
+        / "projects/progress-stories/garage-opening-1.html",
         "projects/progress-stories/driveway-1": ROOT
         / "projects/progress-stories/driveway-1.html",
         "projects/progress-stories/custom-home-2": ROOT

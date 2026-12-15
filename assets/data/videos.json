@@ -1,7 +1,7 @@
 {
   "channel_url": "https://www.youtube.com/@HomeCoreConstruction",
   "channel_handle": "@HomeCoreConstruction",
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "notes": "Source of truth for the Videos page. Only visibility=public entries render. To add a scheduled video on its date: set visibility to public, fill youtube_id and upload_date, then run python3 scripts/build_videos.py. Leave publish_at as documentation of the original schedule.",
   "videos": [
     {
@@ -758,6 +758,34 @@
       "upload_date": "2026-11-27",
       "visibility": "public",
       "youtube_id": "mvz0EbWILDE"
+    },
+    {
+      "blurb": "A brand new entry from the garage, from bare wall to finished hallway.",
+      "description": "A brand new way into the house, straight from the garage. This Long Island family had a house full of kids and friends coming and going, so HomeCore Construction opened up a new entry from the garage into the house. Watch it come together in order: cutting the opening, demo, framing, drywall, tape and mud, paint, the new floor and trim, plus a hallway powder room finished with floral wallpaper, shiplap and a herringbone tile floor.",
+      "duration": "PT30S",
+      "featured": false,
+      "id": "Dec14",
+      "pages": [
+        "projects/progress-stories/garage-opening-1",
+        "whole-home-renovation"
+      ],
+      "publish_at": "2026-12-15T10:30:00-05:00",
+      "shorts": true,
+      "tags": [
+        "Long Island contractor",
+        "garage entry",
+        "mudroom",
+        "new doorway",
+        "powder room remodel",
+        "shiplap",
+        "herringbone tile",
+        "home renovation",
+        "Long Island home renovation"
+      ],
+      "title": "A New Entry From the Garage",
+      "upload_date": "2026-12-15",
+      "visibility": "public",
+      "youtube_id": "t-fmGNzazoI"
     }
   ]
 }
