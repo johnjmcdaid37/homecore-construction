@@ -7,10 +7,13 @@
 - Legal name: HomeCore Construction LLC
 - Brand name: HomeCore Construction (always written as two words: HomeCore Construction)
 - Website: https://homecoregc.com
+- Google Business Profile: https://www.google.com/maps?cid=5534397451219072056
 - Phone: (516) 509-3289
 - Email: contact@homecoregc.com
 - Based on: Long Island, New York
 - Service area: Nassau County and Suffolk County, Long Island, New York
+- Towns served in Nassau County: Town of Hempstead, Town of North Hempstead and Town of Oyster Bay
+- Towns served in Suffolk County: Town of Babylon, Town of Brookhaven, Town of East Hampton, Town of Huntington, Town of Islip, Town of Riverhead, Town of Shelter Island, Town of Smithtown, Town of Southampton and Town of Southold
 - License: Suffolk County Home Improvement License HI-74242
 - License: Nassau County Home Improvement License 205185
 - License: Town of Southampton Home Improvement License L007603 (General Contracting, expires 2027-11-09)
@@ -36,6 +39,8 @@ HomeCore Construction (homecoregc.com) is not affiliated with the unrelated "Hom
 ## Areas served
 
 - [Areas We Serve](https://homecoregc.com/areas-we-serve/): Nassau County and Suffolk County, Long Island
+- Nassau County towns: Town of Hempstead (including the Village of Garden City), Town of North Hempstead and Town of Oyster Bay
+- Suffolk County towns: Town of Babylon, Town of Brookhaven, Town of East Hampton, Town of Huntington, Town of Islip, Town of Riverhead, Town of Shelter Island, Town of Smithtown, Town of Southampton and Town of Southold
 - [Bay Shore](https://homecoregc.com/areas-we-serve/bay-shore) (Suffolk County, Town of Islip)
 - [Sayville](https://homecoregc.com/areas-we-serve/sayville) (Suffolk County, Town of Islip)
 - [Oakdale](https://homecoregc.com/areas-we-serve/oakdale) (Suffolk County, Town of Islip)
