@@ -720,6 +720,8 @@ def patch_page_embeds(public: list[dict]) -> None:
         / "projects/progress-stories/garage-opening-1.html",
         "projects/progress-stories/driveway-1": ROOT
         / "projects/progress-stories/driveway-1.html",
+        "projects/progress-stories/driveway-2": ROOT
+        / "projects/progress-stories/driveway-2.html",
         "projects/progress-stories/custom-home-2": ROOT
         / "projects/progress-stories/custom-home-2.html",
         "projects/progress-stories/custom-home-1": ROOT

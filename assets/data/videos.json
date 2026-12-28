@@ -1,7 +1,7 @@
 {
   "channel_url": "https://www.youtube.com/@HomeCoreConstruction",
   "channel_handle": "@HomeCoreConstruction",
-  "updated": "2026-12-15",
+  "updated": "2026-12-28",
   "notes": "Source of truth for the Videos page. Only visibility=public entries render. To add a scheduled video on its date: set visibility to public, fill youtube_id and upload_date, then run python3 scripts/build_videos.py. Leave publish_at as documentation of the original schedule.",
   "videos": [
     {
@@ -786,6 +786,30 @@
       "upload_date": "2026-12-15",
       "visibility": "public",
       "youtube_id": "t-fmGNzazoI"
+    },
+    {
+      "blurb": "A concrete driveway and front walk with Belgian block edges, from the old surface to a broom finish.",
+      "description": "From a worn out driveway to fresh concrete and a new front walk on Long Island. HomeCore Construction set the Belgian block curb, compacted the gravel base, formed the walkway, laid the rebar grid and poured, finishing with a clean broom finish and the same front walk at the end.",
+      "duration": "PT20S",
+      "featured": false,
+      "id": "Dec24",
+      "pages": [
+        "projects/progress-stories/driveway-2"
+      ],
+      "publish_at": "2026-12-28T10:30:00-05:00",
+      "shorts": true,
+      "tags": [
+        "Long Island contractor",
+        "concrete driveway",
+        "Belgian block",
+        "front walkway",
+        "driveway replacement",
+        "before and after"
+      ],
+      "title": "Driveway and Front Walkway Before and After",
+      "upload_date": "2026-12-28",
+      "visibility": "public",
+      "youtube_id": "vE3--SWEtTI"
     }
   ]
 }

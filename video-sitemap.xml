@@ -455,4 +455,17 @@
       <video:live>no</video:live>
     </video:video>
   </url>
+  <url>
+    <loc>https://homecoregc.com/videos/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/vE3--SWEtTI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Driveway and Front Walkway Before and After</video:title>
+      <video:description>From a worn out driveway to fresh concrete and a new front walk on Long Island. HomeCore Construction set the Belgian block curb, compacted the gravel base, formed the walkway, laid the rebar grid and poured, finishing with a clean broom finish and the same front walk at the end.</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=vE3--SWEtTI</video:content_loc>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/vE3--SWEtTI</video:player_loc>
+      <video:publication_date>2026-12-28T09:00:00-05:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
 </urlset>
